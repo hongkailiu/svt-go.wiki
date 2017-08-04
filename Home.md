@@ -12,4 +12,5 @@ $ ./svt clusterLoader --file=conf/nodeVertical.yaml
 
 ## [Releases](https://github.com/cduser/svt-release/branches)
 
+* [0.0.3](https://github.com/cduser/svt-release/raw/travis_78/svt-0.0.3-Linux-x86_64.tar.gz)
 * [0.0.2](https://github.com/cduser/svt-release/raw/travis_74/svt-0.0.2-Linux-x86_64.tar.gz)
